@@ -1,3 +1,5 @@
+![Project cover](assets/cover.png)
+
 # 🌍 Sky — 3D Interactive Weather Globe & Landmark Explorer
 
 An immersive, high-performance 3D weather web application built with **React 19**, **Three.js**, **react-globe.gl**, **Material-UI (MUI)**, and **Framer Motion**.
